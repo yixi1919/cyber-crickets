@@ -1,0 +1,16 @@
+/Library/
+/Temp/
+/obj/
+/Build/
+/Builds/
+/Captures/
+/Logs/
+/Reports/
+/UserSettings/
+/.vs/
+*.csproj
+*.sln
+*.user
+*.tmp
+*.keystore
+.env

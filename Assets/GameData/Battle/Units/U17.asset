@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c26564a75306115489f34fb646a26ce4, type: 3}
+  m_Name: U17
+  m_EditorClassIdentifier: 
+  parameters:
+    unitId: U17
+    displayName: "\u9632\u7A7A\u874E"
+    layer: 0
+    armorKind: 1
+    targets: 2
+    delivery: 1
+    skill: 0
+    hp: 125
+    armor: 2
+    damage: 14
+    period: 0.8
+    range: 4.5
+    speed: 1.1
+    radius: 0.26
+    critChance: 0
+    critMultiplier: 1
+    bonusLight: 0
+    bonusHeavy: 10
+    penetration: 0
+    aoeRadius: 0
+    estimatedHits: 1
+    hps: 0
+    functionScore: 0
+    skillParameters:
+    - field: projectileSpeed
+      value: 12
+    - field: windup
+      value: 0.12
+  sprite: {fileID: 21300000, guid: b3dc91d7b1fd2174ca5e7f546607e136, type: 3}

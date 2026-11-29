@@ -1,0 +1,1055 @@
+[
+  {
+    "id": "U01_BladeClaw",
+    "name": "刀爪虫",
+    "path": "Assets/Sprite/CyberCrickets_v01/Units/U01_BladeClaw.png",
+    "width": 1254,
+    "height": 1254,
+    "guid": "b37ba1c0c7f82e34ea2b9d0b414e1959",
+    "alpha": true,
+    "sprites": [
+      {
+        "name": "U01_BladeClaw",
+        "rect": [
+          0,
+          0,
+          1254,
+          1254
+        ]
+      }
+    ],
+    "pivot": [
+      0.5,
+      0.2025518341307815
+    ]
+  },
+  {
+    "id": "U02_HeavyShellGuard",
+    "name": "重壳卫",
+    "path": "Assets/Sprite/CyberCrickets_v01/Units/U02_HeavyShellGuard.png",
+    "width": 1254,
+    "height": 1254,
+    "guid": "3ffaf4eb966706f4582ed5dcd77d41da",
+    "alpha": true,
+    "sprites": [
+      {
+        "name": "U02_HeavyShellGuard",
+        "rect": [
+          0,
+          0,
+          1254,
+          1254
+        ]
+      }
+    ],
+    "pivot": [
+      0.5,
+      0.24003189792663476
+    ]
+  },
+  {
+    "id": "U03_NeedleGunner",
+    "name": "针枪怪",
+    "path": "Assets/Sprite/CyberCrickets_v01/Units/U03_NeedleGunner.png",
+    "width": 1254,
+    "height": 1254,
+    "guid": "f5f577a856bc2484693c0c501e8facf0",
+    "alpha": true,
+    "sprites": [
+      {
+        "name": "U03_NeedleGunner",
+        "rect": [
+          0,
+          0,
+          1254,
+          1254
+        ]
+      }
+    ],
+    "pivot": [
+      0.5,
+      0.31738437001594894
+    ]
+  },
+  {
+    "id": "U04_ArmorDrill",
+    "name": "破甲钻",
+    "path": "Assets/Sprite/CyberCrickets_v01/Units/U04_ArmorDrill.png",
+    "width": 1254,
+    "height": 1254,
+    "guid": "e518fcfef590f0f41b3e289b04be3174",
+    "alpha": true,
+    "sprites": [
+      {
+        "name": "U04_ArmorDrill",
+        "rect": [
+          0,
+          0,
+          1254,
+          1254
+        ]
+      }
+    ],
+    "pivot": [
+      0.5,
+      0.2767145135566188
+    ]
+  },
+  {
+    "id": "U05_LightReaper",
+    "name": "猎轻镰",
+    "path": "Assets/Sprite/CyberCrickets_v01/Units/U05_LightReaper.png",
+    "width": 1254,
+    "height": 1254,
+    "guid": "c523de3131836af4f9fbad4914d056e7",
+    "alpha": true,
+    "sprites": [
+      {
+        "name": "U05_LightReaper",
+        "rect": [
+          0,
+          0,
+          1254,
+          1254
+        ]
+      }
+    ],
+    "pivot": [
+      0.5,
+      0.05342902711323764
+    ]
+  },
+  {
+    "id": "U06_BurstSac",
+    "name": "爆囊虫",
+    "path": "Assets/Sprite/CyberCrickets_v01/Units/U06_BurstSac.png",
+    "width": 1254,
+    "height": 1254,
+    "guid": "919e2d40b12c4624ab84f45c1fbbc521",
+    "alpha": true,
+    "sprites": [
+      {
+        "name": "U06_BurstSac",
+        "rect": [
+          0,
+          0,
+          1254,
+          1254
+        ]
+      }
+    ],
+    "pivot": [
+      0.5,
+      0.1674641148325359
+    ]
+  },
+  {
+    "id": "U07_FlameBeast",
+    "name": "喷焰兽",
+    "path": "Assets/Sprite/CyberCrickets_v01/Units/U07_FlameBeast.png",
+    "width": 1254,
+    "height": 1254,
+    "guid": "8605cc13b76231d45bcfd46d345251b0",
+    "alpha": true,
+    "sprites": [
+      {
+        "name": "U07_FlameBeast",
+        "rect": [
+          0,
+          0,
+          1254,
+          1254
+        ]
+      }
+    ],
+    "pivot": [
+      0.5,
+      0.18421052631578946
+    ]
+  },
+  {
+    "id": "U09_SniperSpider",
+    "name": "狙击蛛",
+    "path": "Assets/Sprite/CyberCrickets_v01/Units/U09_SniperSpider.png",
+    "width": 1254,
+    "height": 1254,
+    "guid": "353e6c83991505146bcb4447ebe04c12",
+    "alpha": true,
+    "sprites": [
+      {
+        "name": "U09_SniperSpider",
+        "rect": [
+          0,
+          0,
+          1254,
+          1254
+        ]
+      }
+    ],
+    "pivot": [
+      0.5,
+      0.32456140350877194
+    ]
+  },
+  {
+    "id": "U10_ChainEel",
+    "name": "电链鳗",
+    "path": "Assets/Sprite/CyberCrickets_v01/Units/U10_ChainEel.png",
+    "width": 1254,
+    "height": 1254,
+    "guid": "6a60f1b60efb165409f497a8233d6e5b",
+    "alpha": true,
+    "sprites": [
+      {
+        "name": "U10_ChainEel",
+        "rect": [
+          0,
+          0,
+          1254,
+          1254
+        ]
+      }
+    ],
+    "pivot": [
+      0.5,
+      0.21690590111642744
+    ]
+  },
+  {
+    "id": "U11_FrostGel",
+    "name": "霜胶怪",
+    "path": "Assets/Sprite/CyberCrickets_v01/Units/U11_FrostGel.png",
+    "width": 1254,
+    "height": 1254,
+    "guid": "2c3c56b2b8b72334ebd5a16b4e4ff210",
+    "alpha": true,
+    "sprites": [
+      {
+        "name": "U11_FrostGel",
+        "rect": [
+          0,
+          0,
+          1254,
+          1254
+        ]
+      }
+    ],
+    "pivot": [
+      0.5,
+      0.16586921850079744
+    ]
+  },
+  {
+    "id": "U12_MedicGel",
+    "name": "医胶虫",
+    "path": "Assets/Sprite/CyberCrickets_v01/Units/U12_MedicGel.png",
+    "width": 1254,
+    "height": 1254,
+    "guid": "687d0176cebcf0245baeff2dd09cafc1",
+    "alpha": true,
+    "sprites": [
+      {
+        "name": "U12_MedicGel",
+        "rect": [
+          0,
+          0,
+          1254,
+          1254
+        ]
+      }
+    ],
+    "pivot": [
+      0.5,
+      0.16905901116427433
+    ]
+  },
+  {
+    "id": "U08_MortarEye",
+    "name": "迫击眼",
+    "path": "Assets/Sprite/CyberCrickets_v01/Units/U08_MortarEye.png",
+    "width": 1254,
+    "height": 1254,
+    "guid": "a36c4248a05fb324da9c800d0d7d63cc",
+    "alpha": true,
+    "sprites": [
+      {
+        "name": "U08_MortarEye",
+        "rect": [
+          0,
+          0,
+          1254,
+          1254
+        ]
+      }
+    ],
+    "pivot": [
+      0.5,
+      0.12998405103668262
+    ]
+  },
+  {
+    "id": "U13_RallyDrum",
+    "name": "振奋鼓",
+    "path": "Assets/Sprite/CyberCrickets_v01/Units/U13_RallyDrum.png",
+    "width": 1254,
+    "height": 1254,
+    "guid": "f01040eb675e1ad4f89c0813bc4ae196",
+    "alpha": true,
+    "sprites": [
+      {
+        "name": "U13_RallyDrum",
+        "rect": [
+          0,
+          0,
+          1254,
+          1254
+        ]
+      }
+    ],
+    "pivot": [
+      0.5,
+      0.22807017543859648
+    ]
+  },
+  {
+    "id": "U14_CorrosionMoth",
+    "name": "蚀甲蛾",
+    "path": "Assets/Sprite/CyberCrickets_v01/Units/U14_CorrosionMoth.png",
+    "width": 1254,
+    "height": 1254,
+    "guid": "2b2ad60b93cddf84e8fcb888299c3e08",
+    "alpha": true,
+    "sprites": [
+      {
+        "name": "U14_CorrosionMoth",
+        "rect": [
+          0,
+          0,
+          1254,
+          1254
+        ]
+      }
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "U15_BladeMosquito",
+    "name": "飞刃蚊",
+    "path": "Assets/Sprite/CyberCrickets_v01/Units/U15_BladeMosquito.png",
+    "width": 1254,
+    "height": 1254,
+    "guid": "8fdc59ef1369e8c4e96278edc9a39cfc",
+    "alpha": true,
+    "sprites": [
+      {
+        "name": "U15_BladeMosquito",
+        "rect": [
+          0,
+          0,
+          1254,
+          1254
+        ]
+      }
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "U16_BomberCrow",
+    "name": "轰炸鸦",
+    "path": "Assets/Sprite/CyberCrickets_v01/Units/U16_BomberCrow.png",
+    "width": 1254,
+    "height": 1254,
+    "guid": "d3679353d1b6e2242aa05e96683a04b0",
+    "alpha": true,
+    "sprites": [
+      {
+        "name": "U16_BomberCrow",
+        "rect": [
+          0,
+          0,
+          1254,
+          1254
+        ]
+      }
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "U17_AntiAirScorpion",
+    "name": "防空蝎",
+    "path": "Assets/Sprite/CyberCrickets_v01/Units/U17_AntiAirScorpion.png",
+    "width": 1254,
+    "height": 1254,
+    "guid": "b3dc91d7b1fd2174ca5e7f546607e136",
+    "alpha": true,
+    "sprites": [
+      {
+        "name": "U17_AntiAirScorpion",
+        "rect": [
+          0,
+          0,
+          1254,
+          1254
+        ]
+      }
+    ],
+    "pivot": [
+      0.5,
+      0.10047846889952153
+    ]
+  },
+  {
+    "id": "U18_PiercingSpear",
+    "name": "贯穿矛",
+    "path": "Assets/Sprite/CyberCrickets_v01/Units/U18_PiercingSpear.png",
+    "width": 1254,
+    "height": 1254,
+    "guid": "1870b67cadddf3d4caba2de908b2d0f3",
+    "alpha": true,
+    "sprites": [
+      {
+        "name": "U18_PiercingSpear",
+        "rect": [
+          0,
+          0,
+          1254,
+          1254
+        ]
+      }
+    ],
+    "pivot": [
+      0.5,
+      0.2982456140350877
+    ]
+  },
+  {
+    "id": "U19_ThornTurtle",
+    "name": "反伤龟",
+    "path": "Assets/Sprite/CyberCrickets_v01/Units/U19_ThornTurtle.png",
+    "width": 1254,
+    "height": 1254,
+    "guid": "b97cb66861a26804c9938f0e15c6f139",
+    "alpha": true,
+    "sprites": [
+      {
+        "name": "U19_ThornTurtle",
+        "rect": [
+          0,
+          0,
+          1254,
+          1254
+        ]
+      }
+    ],
+    "pivot": [
+      0.5,
+      0.22647527910685805
+    ]
+  },
+  {
+    "id": "U20_ExecutionHook",
+    "name": "处决钩",
+    "path": "Assets/Sprite/CyberCrickets_v01/Units/U20_ExecutionHook.png",
+    "width": 1254,
+    "height": 1254,
+    "guid": "43de4bacaed200b42a57f2aafd8bcb1d",
+    "alpha": true,
+    "sprites": [
+      {
+        "name": "U20_ExecutionHook",
+        "rect": [
+          0,
+          0,
+          1254,
+          1254
+        ]
+      }
+    ],
+    "pivot": [
+      0.5,
+      0.1682615629984051
+    ]
+  },
+  {
+    "id": "UI_Components",
+    "name": "UI组件图集",
+    "path": "Assets/Sprite/CyberCrickets_v01/UI/UI_Components.png",
+    "width": 1254,
+    "height": 1254,
+    "guid": "2eb2c5c6933d55c48b68728d6e710c8d",
+    "alpha": true,
+    "sprites": [
+      {
+        "name": "Card_Normal",
+        "rect": [
+          42,
+          853,
+          268,
+          327
+        ],
+        "border": [
+          36,
+          36,
+          36,
+          36
+        ]
+      },
+      {
+        "name": "Card_Selected",
+        "rect": [
+          346,
+          853,
+          265,
+          327
+        ],
+        "border": [
+          36,
+          36,
+          36,
+          36
+        ]
+      },
+      {
+        "name": "Card_Hover",
+        "rect": [
+          644,
+          853,
+          267,
+          327
+        ],
+        "border": [
+          36,
+          36,
+          36,
+          36
+        ]
+      },
+      {
+        "name": "Card_Disabled",
+        "rect": [
+          944,
+          853,
+          268,
+          327
+        ],
+        "border": [
+          36,
+          36,
+          36,
+          36
+        ]
+      },
+      {
+        "name": "Button_Primary",
+        "rect": [
+          40,
+          663,
+          282,
+          107
+        ],
+        "border": [
+          35,
+          35,
+          35,
+          35
+        ]
+      },
+      {
+        "name": "Button_Secondary",
+        "rect": [
+          336,
+          663,
+          283,
+          107
+        ],
+        "border": [
+          35,
+          35,
+          35,
+          35
+        ]
+      },
+      {
+        "name": "Button_Pressed",
+        "rect": [
+          631,
+          663,
+          287,
+          107
+        ],
+        "border": [
+          35,
+          35,
+          35,
+          35
+        ]
+      },
+      {
+        "name": "Button_Disabled",
+        "rect": [
+          932,
+          663,
+          284,
+          107
+        ],
+        "border": [
+          35,
+          35,
+          35,
+          35
+        ]
+      },
+      {
+        "name": "Panel_Preparing",
+        "rect": [
+          41,
+          323,
+          274,
+          265
+        ],
+        "border": [
+          72,
+          72,
+          72,
+          72
+        ]
+      },
+      {
+        "name": "Panel_Preview",
+        "rect": [
+          345,
+          323,
+          268,
+          265
+        ],
+        "border": [
+          72,
+          72,
+          72,
+          72
+        ]
+      },
+      {
+        "name": "Panel_Result",
+        "rect": [
+          641,
+          323,
+          271,
+          265
+        ],
+        "border": [
+          72,
+          72,
+          72,
+          72
+        ]
+      },
+      {
+        "name": "Panel_Dialog",
+        "rect": [
+          939,
+          323,
+          276,
+          265
+        ],
+        "border": [
+          72,
+          72,
+          72,
+          72
+        ]
+      },
+      {
+        "name": "Health_Track",
+        "rect": [
+          41,
+          126,
+          350,
+          68
+        ],
+        "border": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "name": "Health_Fill",
+        "rect": [
+          422,
+          126,
+          357,
+          68
+        ],
+        "border": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "name": "Toggle_Off",
+        "rect": [
+          833,
+          80,
+          155,
+          156
+        ],
+        "border": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "name": "Toggle_On",
+        "rect": [
+          1050,
+          79,
+          159,
+          160
+        ],
+        "border": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "UI_Icons",
+    "name": "功能状态图标图集",
+    "path": "Assets/Sprite/CyberCrickets_v01/UI/UI_Icons.png",
+    "width": 1268,
+    "height": 1241,
+    "guid": "8d1d7b876579e1c45909cb4ee2286d93",
+    "alpha": true,
+    "sprites": [
+      {
+        "name": "Target_Ground",
+        "rect": [
+          56,
+          941,
+          247,
+          267
+        ],
+        "border": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "name": "Target_Air",
+        "rect": [
+          342,
+          974,
+          276,
+          204
+        ],
+        "border": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "name": "Target_Both",
+        "rect": [
+          639,
+          956,
+          286,
+          225
+        ],
+        "border": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "name": "Target_None",
+        "rect": [
+          971,
+          942,
+          262,
+          264
+        ],
+        "border": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "name": "Armor_Light",
+        "rect": [
+          85,
+          636,
+          182,
+          274
+        ],
+        "border": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "name": "Armor_Heavy",
+        "rect": [
+          352,
+          632,
+          256,
+          277
+        ],
+        "border": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "name": "Status_Slow",
+        "rect": [
+          653,
+          626,
+          255,
+          284
+        ],
+        "border": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "name": "Status_ArmorBreak",
+        "rect": [
+          965,
+          630,
+          263,
+          280
+        ],
+        "border": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "name": "Status_Heal",
+        "rect": [
+          57,
+          351,
+          242,
+          241
+        ],
+        "border": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "name": "Status_Rally",
+        "rect": [
+          378,
+          328,
+          212,
+          272
+        ],
+        "border": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "name": "Combat_Critical",
+        "rect": [
+          649,
+          333,
+          274,
+          272
+        ],
+        "border": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "name": "Combat_AOE",
+        "rect": [
+          961,
+          334,
+          272,
+          271
+        ],
+        "border": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "name": "Action_Add",
+        "rect": [
+          49,
+          47,
+          257,
+          257
+        ],
+        "border": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "name": "Action_Remove",
+        "rect": [
+          365,
+          128,
+          244,
+          95
+        ],
+        "border": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "name": "Action_Undo",
+        "rect": [
+          653,
+          58,
+          261,
+          221
+        ],
+        "border": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "name": "Action_Clear",
+        "rect": [
+          991,
+          44,
+          217,
+          266
+        ],
+        "border": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Team_Markers",
+    "name": "阵营与飞行底环图集",
+    "path": "Assets/Sprite/CyberCrickets_v01/Markers/Team_Markers.png",
+    "width": 1448,
+    "height": 1086,
+    "guid": "01aedec28ccccce4fa05ce0c1adab722",
+    "alpha": true,
+    "sprites": [
+      {
+        "name": "Ring_Ally_Solid",
+        "rect": [
+          54,
+          633,
+          616,
+          274
+        ],
+        "border": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "name": "Ring_Enemy_Notched",
+        "rect": [
+          777,
+          633,
+          590,
+          274
+        ],
+        "border": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "name": "Shadow_Ally_Air",
+        "rect": [
+          57,
+          157,
+          610,
+          266
+        ],
+        "border": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "name": "Shadow_Enemy_Air",
+        "rect": [
+          780,
+          157,
+          610,
+          267
+        ],
+        "border": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  }
+]

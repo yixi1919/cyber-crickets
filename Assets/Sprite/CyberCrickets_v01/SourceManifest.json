@@ -1,0 +1,188 @@
+[
+  {
+    "id": "U01_BladeClaw",
+    "name": "刀爪虫",
+    "kind": "Units",
+    "path": "C:\\Users\\yixi\\.codex\\generated_images\\01a1279a-d0a7-7523-abdc-4dbd080e61f5\\exec-783f1b12-5aec-45d4-8b49-207ee7511653.png"
+  },
+  {
+    "id": "U02_HeavyShellGuard",
+    "name": "重壳卫",
+    "kind": "Units",
+    "path": "C:\\Users\\yixi\\.codex\\generated_images\\01a1279a-d0a7-7523-abdc-4dbd080e61f5\\exec-12b722ee-f15b-445a-ada3-0a959a61f803.png"
+  },
+  {
+    "id": "U03_NeedleGunner",
+    "name": "针枪怪",
+    "kind": "Units",
+    "path": "C:\\Users\\yixi\\.codex\\generated_images\\01a1279a-d0a7-7523-abdc-4dbd080e61f5\\exec-6b7d0e7e-0ef8-4281-9790-06842a1c8c46.png"
+  },
+  {
+    "id": "U04_ArmorDrill",
+    "name": "破甲钻",
+    "kind": "Units",
+    "path": "C:\\Users\\yixi\\.codex\\generated_images\\01a1279a-d0a7-7523-abdc-4dbd080e61f5\\exec-302db090-c74c-47fc-a83b-fec7d681a2dc.png"
+  },
+  {
+    "id": "U05_LightReaper",
+    "name": "猎轻镰",
+    "kind": "Units",
+    "path": "C:\\Users\\yixi\\.codex\\generated_images\\01a1279a-d0a7-7523-abdc-4dbd080e61f5\\exec-46b03eb0-0c32-49cf-932a-1938d0377412.png"
+  },
+  {
+    "id": "U06_BurstSac",
+    "name": "爆囊虫",
+    "kind": "Units",
+    "path": "C:\\Users\\yixi\\.codex\\generated_images\\01a1279a-d0a7-7523-abdc-4dbd080e61f5\\exec-461d6c9c-a269-4c95-9d1d-41061812d7b8.png"
+  },
+  {
+    "id": "U07_FlameBeast",
+    "name": "喷焰兽",
+    "kind": "Units",
+    "path": "C:\\Users\\yixi\\.codex\\generated_images\\01a1279a-d0a7-7523-abdc-4dbd080e61f5\\exec-b45d7603-0a2c-4ae7-848a-ed291340d82b.png"
+  },
+  {
+    "id": "U09_SniperSpider",
+    "name": "狙击蛛",
+    "kind": "Units",
+    "path": "C:\\Users\\yixi\\.codex\\generated_images\\01a1279a-d0a7-7523-abdc-4dbd080e61f5\\exec-d8119ace-a93e-4324-9291-8b5bccb56f7a.png"
+  },
+  {
+    "id": "U10_ChainEel",
+    "name": "电链鳗",
+    "kind": "Units",
+    "path": "C:\\Users\\yixi\\.codex\\generated_images\\01a1279a-d0a7-7523-abdc-4dbd080e61f5\\exec-3f2285a2-476a-4274-a627-55997dc9f9aa.png"
+  },
+  {
+    "id": "U11_FrostGel",
+    "name": "霜胶怪",
+    "kind": "Units",
+    "path": "C:\\Users\\yixi\\.codex\\generated_images\\01a1279a-d0a7-7523-abdc-4dbd080e61f5\\exec-67d82a08-ba99-4180-911c-ee81f1eb0436.png"
+  },
+  {
+    "id": "U12_MedicGel",
+    "name": "医胶虫",
+    "kind": "Units",
+    "path": "C:\\Users\\yixi\\.codex\\generated_images\\01a1279a-d0a7-7523-abdc-4dbd080e61f5\\exec-ecd2716e-6650-415e-9426-7e33d85c243b.png"
+  },
+  {
+    "id": "U08_MortarEye",
+    "name": "迫击眼",
+    "kind": "Units",
+    "path": "C:\\Users\\yixi\\.codex\\generated_images\\01a1279a-d0a7-7523-abdc-4dbd080e61f5\\exec-f6da7bee-9417-412a-8d82-120a5e9c663d.png"
+  },
+  {
+    "id": "U13_RallyDrum",
+    "name": "振奋鼓",
+    "kind": "Units",
+    "path": "C:\\Users\\yixi\\.codex\\generated_images\\01a1279a-d0a7-7523-abdc-4dbd080e61f5\\exec-562b7324-ee9e-49d9-9797-76b12cdc6c64.png"
+  },
+  {
+    "id": "U14_CorrosionMoth",
+    "name": "蚀甲蛾",
+    "kind": "Units",
+    "path": "C:\\Users\\yixi\\.codex\\generated_images\\01a1279a-d0a7-7523-abdc-4dbd080e61f5\\exec-30ae1fb1-2dac-4feb-9aa0-19dcd3945063.png"
+  },
+  {
+    "id": "U15_BladeMosquito",
+    "name": "飞刃蚊",
+    "kind": "Units",
+    "path": "C:\\Users\\yixi\\.codex\\generated_images\\01a1279a-d0a7-7523-abdc-4dbd080e61f5\\exec-02a71e60-5be0-47a1-8f9c-c06d3f45eaad.png"
+  },
+  {
+    "id": "U16_BomberCrow",
+    "name": "轰炸鸦",
+    "kind": "Units",
+    "path": "C:\\Users\\yixi\\.codex\\generated_images\\01a1279a-d0a7-7523-abdc-4dbd080e61f5\\exec-e6776cfc-12f0-4f00-b192-4d0d987f25f5.png"
+  },
+  {
+    "id": "U17_AntiAirScorpion",
+    "name": "防空蝎",
+    "kind": "Units",
+    "path": "C:\\Users\\yixi\\.codex\\generated_images\\01a1279a-d0a7-7523-abdc-4dbd080e61f5\\exec-f8449f98-8bac-48de-b98c-d6f751056e90.png"
+  },
+  {
+    "id": "U18_PiercingSpear",
+    "name": "贯穿矛",
+    "kind": "Units",
+    "path": "C:\\Users\\yixi\\.codex\\generated_images\\01a1279a-d0a7-7523-abdc-4dbd080e61f5\\exec-331a4e6a-9dae-4e97-b59f-c78578e33ee3.png"
+  },
+  {
+    "id": "U19_ThornTurtle",
+    "name": "反伤龟",
+    "kind": "Units",
+    "path": "C:\\Users\\yixi\\.codex\\generated_images\\01a1279a-d0a7-7523-abdc-4dbd080e61f5\\exec-f68141ce-f903-41f1-af19-8bf07748da22.png"
+  },
+  {
+    "id": "U20_ExecutionHook",
+    "name": "处决钩",
+    "kind": "Units",
+    "path": "C:\\Users\\yixi\\.codex\\generated_images\\01a1279a-d0a7-7523-abdc-4dbd080e61f5\\exec-7e364754-eab1-410a-824a-cb23d30027be.png"
+  },
+  {
+    "id": "UI_Components",
+    "name": "UI组件图集",
+    "kind": "UI",
+    "cols": 4,
+    "rows": 4,
+    "names": [
+      "Card_Normal",
+      "Card_Selected",
+      "Card_Hover",
+      "Card_Disabled",
+      "Button_Primary",
+      "Button_Secondary",
+      "Button_Pressed",
+      "Button_Disabled",
+      "Panel_Preparing",
+      "Panel_Preview",
+      "Panel_Result",
+      "Panel_Dialog",
+      "Health_Track",
+      "Health_Fill",
+      "Toggle_Off",
+      "Toggle_On"
+    ],
+    "path": "C:\\Users\\yixi\\.codex\\generated_images\\01a1279a-d0a7-7523-abdc-4dbd080e61f5\\exec-2d7b3577-62fd-4c5d-9507-b694d540143d.png"
+  },
+  {
+    "id": "UI_Icons",
+    "name": "功能状态图标图集",
+    "kind": "UI",
+    "cols": 4,
+    "rows": 4,
+    "names": [
+      "Target_Ground",
+      "Target_Air",
+      "Target_Both",
+      "Target_None",
+      "Armor_Light",
+      "Armor_Heavy",
+      "Status_Slow",
+      "Status_ArmorBreak",
+      "Status_Heal",
+      "Status_Rally",
+      "Combat_Critical",
+      "Combat_AOE",
+      "Action_Add",
+      "Action_Remove",
+      "Action_Undo",
+      "Action_Clear"
+    ],
+    "path": "C:\\Users\\yixi\\.codex\\generated_images\\01a1279a-d0a7-7523-abdc-4dbd080e61f5\\exec-1ff6ea41-4507-426b-944e-a9caf8a5b807.png"
+  },
+  {
+    "id": "Team_Markers",
+    "name": "阵营与飞行底环图集",
+    "kind": "Markers",
+    "cols": 2,
+    "rows": 2,
+    "names": [
+      "Ring_Ally_Solid",
+      "Ring_Enemy_Notched",
+      "Shadow_Ally_Air",
+      "Shadow_Enemy_Air"
+    ],
+    "path": "C:\\Users\\yixi\\.codex\\generated_images\\01a1279a-d0a7-7523-abdc-4dbd080e61f5\\exec-815e348a-0ddf-4f23-b388-848a11a36c1a.png"
+  }
+]

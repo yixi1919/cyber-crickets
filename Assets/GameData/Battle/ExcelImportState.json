@@ -1,0 +1,30 @@
+{
+    "schemaVersion": 1,
+    "toolVersion": "excel-import-1.0",
+    "sourcePath": "Assets/赛博斗蛐蛐_数值平衡表.xlsx",
+    "sourceHash": "2f02bdea5cd1ff7ccf69c3d291d2e25eeec1a6beffbbbfce9e6971e174e21ee1",
+    "dataHash": "48742dc24a94f45a8e1a41e417057b2b8e89dc18361656f40302e252802d0fbe",
+    "importedUtc": "2026-10-15T01:29:36.0360806Z",
+    "unitIds": [
+        "U01",
+        "U02",
+        "U03",
+        "U04",
+        "U05",
+        "U06",
+        "U07",
+        "U08",
+        "U09",
+        "U10",
+        "U11",
+        "U12",
+        "U13",
+        "U14",
+        "U15",
+        "U16",
+        "U17",
+        "U18",
+        "U19",
+        "U20"
+    ]
+}

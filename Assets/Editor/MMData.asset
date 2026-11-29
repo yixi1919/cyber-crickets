@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 439dfc9d30e7e6847aecf0c884ca3a0e, type: 3}
+  m_Name: MMData
+  m_EditorClassIdentifier: 
+  myStringList:
+  - "\u654C\u4EBA,\u653B\u51FB,\u9632\u5FA1,\u8840,\u84DD,\u5907\u6CE8"
+  - "A\u5730\u9762,1,2,233,12,\u662F\u7B2C\u4E09\u4E2A\u7B2C\u56DB\u4E2A\u662F"
+  - "B\u98DE\u884C,3,3,214,13,\u6492\u6CD5\u53D1\u53D1"
+  - "C\u7206\u70B8,5,2,543,14,\u6848\u8BF4\u6CD5\u662F\u4E2AVS\u5427"
+  - "D\u98DE\u673A,7,3,640,15,\u662F\u4E2A\u5546\u4EBA\u521A\u521A"
+  - "E\u7CBE\u82F1,9,3,795,16,\u6C34\u679C\u86CB\u7CD5"
+  - "Fboss1,11,4,950,17,\u5230\u4ED8\u5F88\u8D35\u7684\u5B98\u65B9"
+  myStringList1:
+  - "A\u5730\u9762"
+  - "B\u98DE\u884C"
+  - "C\u7206\u70B8"
+  - "D\u98DE\u673A"
+  - "E\u7CBE\u82F1"
+  - Fboss1
+  myStringList2:
+  - 1
+  - 3
+  - 5
+  - 7
+  - 9
+  - 11
+  myStringList3:
+  - 2
+  - 3
+  - 2
+  - 3
+  - 3
+  - 4
+  myStringList4:
+  - 233
+  - 214
+  - 543
+  - 640
+  - 795
+  - 950

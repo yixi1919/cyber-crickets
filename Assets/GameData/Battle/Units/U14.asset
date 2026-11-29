@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c26564a75306115489f34fb646a26ce4, type: 3}
+  m_Name: U14
+  m_EditorClassIdentifier: 
+  parameters:
+    unitId: U14
+    displayName: "\u8680\u7532\u86FE"
+    layer: 1
+    armorKind: 0
+    targets: 3
+    delivery: 1
+    skill: 8
+    hp: 55
+    armor: 0
+    damage: 4
+    period: 1
+    range: 3
+    speed: 1.8
+    radius: 0.2
+    critChance: 0
+    critMultiplier: 1
+    bonusLight: 0
+    bonusHeavy: 0
+    penetration: 0
+    aoeRadius: 0
+    estimatedHits: 1
+    hps: 0
+    functionScore: 14
+    skillParameters:
+    - field: armorReduction
+      value: 2
+    - field: armorReductionDuration
+      value: 3
+    - field: projectileSpeed
+      value: 12
+    - field: windup
+      value: 0.12
+  sprite: {fileID: 21300000, guid: 2b2ad60b93cddf84e8fcb888299c3e08, type: 3}

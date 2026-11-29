@@ -1,0 +1,9 @@
+{
+  "name": "CyberCrickets.Excel.Editor",
+  "rootNamespace": "CyberCrickets.ExcelTools",
+  "references": ["Game.Runtime"],
+  "includePlatforms": ["Editor"],
+  "overrideReferences": true,
+  "precompiledReferences": ["ExcelDataReader.dll"],
+  "autoReferenced": true
+}

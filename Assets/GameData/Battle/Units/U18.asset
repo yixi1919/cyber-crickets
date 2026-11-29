@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c26564a75306115489f34fb646a26ce4, type: 3}
+  m_Name: U18
+  m_EditorClassIdentifier: 
+  parameters:
+    unitId: U18
+    displayName: "\u8D2F\u7A7F\u77DB"
+    layer: 0
+    armorKind: 1
+    targets: 1
+    delivery: 2
+    skill: 10
+    hp: 120
+    armor: 1
+    damage: 24
+    period: 1.5
+    range: 4
+    speed: 1.1
+    radius: 0.25
+    critChance: 0
+    critMultiplier: 1
+    bonusLight: 0
+    bonusHeavy: 6
+    penetration: 1
+    aoeRadius: 0.45
+    estimatedHits: 1.8
+    hps: 0
+    functionScore: 0
+    skillParameters:
+    - field: maxTargets
+      value: 3
+    - field: projectileSpeed
+      value: 12
+    - field: secondFactor
+      value: 0.7
+    - field: thirdFactor
+      value: 0.5
+    - field: windup
+      value: 0.12
+  sprite: {fileID: 21300000, guid: 1870b67cadddf3d4caba2de908b2d0f3, type: 3}
